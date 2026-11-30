@@ -4,7 +4,9 @@ Accept payments via EnotIo ([enot.io](https://enot.io/)) using this Laravel fram
 
 - receive payments, adding just the two callbacks
 
-#### Laravel >= 11.*, PHP >= 8.2
+#### Laravel >= 12.*, PHP >= 8.2
+> To use the package for Laravel 11.* use the [6.x](https://github.com/Weishaypt/laravel-enot-io/tree/6.x) branch
+>
 > To use the package for Laravel 10.* use the [5.x](https://github.com/Weishaypt/laravel-enot-io/tree/5.x) branch
 > 
 > To use the package for Laravel 9.* use the [4.x](https://github.com/Weishaypt/laravel-enot-io/tree/4.x) branch
